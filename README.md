@@ -22,6 +22,6 @@ A calming, minimalist interface inspired by Islamic aesthetics, with soft colour
 
 [🌿 Open Amaanah](https://takhiyazainab.github.io/Amaanah---A-study-planner/)
 
-💚 Our Goal
+💚 Goal
 
 Making everyday student life simpler, more organised and productive.
