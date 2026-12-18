@@ -20,7 +20,7 @@ A calming, minimalist interface inspired by Islamic aesthetics, with soft colour
 
 🔗 Try Amaanah
 
-"Open the App"  https://takhiyazainab.github.io/amaanah-student-planner/
+[🌿 Open Amaanah](https://takhiyazainab.github.io/amaanah-student-planner/)
 
 💚 Our Goal
 
